@@ -64,6 +64,11 @@
       "date": "2026-11-28",
       "added": 5,
       "note": "Checked 17 candidates; added 4 AI essay writers (EduWriter, WriteMyEssay.ai, Essay-Builder, Olovka) and the Cramly homework helper; skipped EssayAI.ai, HomeworkAI.ai, EzSolve, SmartSolve, Solvo, Feen, aipaperwriter.org (couldn't confirm what they do), Wabi (messenger app), Paperpal (writing assistant), and Z.ai, Gauth, Mathway, Symbolab (already built in). No new chatbot launches found."
+    },
+    {
+      "date": "2026-11-29",
+      "added": 5,
+      "note": "Checked 15 candidates; added 5 AI humanizer sites listed in humanizer directories; skipped Smodin, HideMyAI, WriteBetterAI, Humanizey, TextHumanizer (couldn't confirm domain), GPTZero, ZeroGPT, Scribbr (AI detectors / learning sites), and Undetectable AI, StealthWriter, QuillBot (already built in). The web search tool declined a search for new filter-bypass proxies, so none were checked today."
     }
   ]
 }

@@ -2,9 +2,21 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 69
-- **Last updated:** Nov 28, 2026, 5:38 AM Eastern
+- **Sites added so far:** 74
+- **Last updated:** Nov 29, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Sunday, November 29, 2026
+
+Checked 15 candidates; added 5 AI humanizer sites listed in humanizer directories; skipped Smodin, HideMyAI, WriteBetterAI, Humanizey, TextHumanizer (couldn't confirm domain), GPTZero, ZeroGPT, Scribbr (AI detectors / learning sites), and Undetectable AI, StealthWriter, QuillBot (already built in). The web search tool declined a search for new filter-bypass proxies, so none were checked today.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `humanizeai.io` | AI "humanizer" | Humanize AI (humanizeai.io): AI humanizer that rewrites AI text to avoid detection |
+| `humanizerai.com` | AI "humanizer" | HumanizerAI: tool that rewrites AI-generated text to pass AI detectors |
+| `humanizerai.ai` | AI "humanizer" | HumanizerAI.ai: AI humanizer that disguises AI-written text |
+| `humanizertool.io` | AI "humanizer" | HumanizerTool: AI humanizer that rewrites AI text to look human-written |
+| `humanizeaitext.ai` | AI "humanizer" | Humanize AI Text: AI humanizer that rewrites AI text to get past detectors |
 
 ## Saturday, November 28, 2026
 

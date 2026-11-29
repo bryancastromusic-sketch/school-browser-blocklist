@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T10:38:21Z",
+  "updated": "2026-11-29T10:38:04Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -415,6 +415,36 @@
       "reason": "Cramly: AI essay writer and homework helper that solves multiple-choice and math questions",
       "added": "2026-11-28",
       "category": "ai-homework"
+    },
+    {
+      "site": "humanizeai.io",
+      "reason": "Humanize AI (humanizeai.io): AI humanizer that rewrites AI text to avoid detection",
+      "added": "2026-11-29",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizerai.com",
+      "reason": "HumanizerAI: tool that rewrites AI-generated text to pass AI detectors",
+      "added": "2026-11-29",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizerai.ai",
+      "reason": "HumanizerAI.ai: AI humanizer that disguises AI-written text",
+      "added": "2026-11-29",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizertool.io",
+      "reason": "HumanizerTool: AI humanizer that rewrites AI text to look human-written",
+      "added": "2026-11-29",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizeaitext.ai",
+      "reason": "Humanize AI Text: AI humanizer that rewrites AI text to get past detectors",
+      "added": "2026-11-29",
+      "category": "ai-humanizer"
     }
   ]
 }
