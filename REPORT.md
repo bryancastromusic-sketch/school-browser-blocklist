@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 74
-- **Last updated:** Nov 29, 2026, 5:38 AM Eastern
+- **Sites added so far:** 76
+- **Last updated:** Nov 30, 2026, 5:37 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Monday, November 30, 2026
+
+Checked 6 candidates (follow-ups from yesterday plus news search); added Smodin and HideMyAI; skipped WriteBetterAI (couldn't confirm domain) and generic App Store chatbot apps (no website). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `smodin.io` | AI writing tool | Smodin: student AI writing site with essay writer, rewriter and 'detect & bypass AI' humanizer |
+| `hidemy.ai` | AI "humanizer" | HideMyAI: AI humanizer that makes AI-written text harder for detectors to flag |
 
 ## Sunday, November 29, 2026
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T10:38:04Z",
+  "updated": "2026-11-30T10:37:52Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -444,6 +444,18 @@
       "site": "humanizeaitext.ai",
       "reason": "Humanize AI Text: AI humanizer that rewrites AI text to get past detectors",
       "added": "2026-11-29",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "smodin.io",
+      "reason": "Smodin: student AI writing site with essay writer, rewriter and 'detect & bypass AI' humanizer",
+      "added": "2026-11-30",
+      "category": "ai-writing"
+    },
+    {
+      "site": "hidemy.ai",
+      "reason": "HideMyAI: AI humanizer that makes AI-written text harder for detectors to flag",
+      "added": "2026-11-30",
       "category": "ai-humanizer"
     }
   ]
