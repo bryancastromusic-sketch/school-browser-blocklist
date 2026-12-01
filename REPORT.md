@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 76
-- **Last updated:** Nov 30, 2026, 5:37 AM Eastern
+- **Sites added so far:** 78
+- **Last updated:** Dec 1, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Tuesday, December 1, 2026
+
+Checked 10 candidates; added a no-login ChatGPT wrapper (AIFreeForever) and the iAsk AI answer engine; skipped TutorGPT (couldn't confirm domain), Decopy.ai (mainly an AI detector), government chatbots (America.gov, GOV.UK, CRA, VA), App Store-only solver apps, and Solvely and HomeworkAI (already listed or unconfirmed).
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `aifreeforever.com` | AI chatbot | AIFreeForever: unofficial site offering free no-login chat with ChatGPT models (e.g. 'GPT-6 Luna') |
+| `iask.ai` | AI chatbot | iAsk AI: AI answer engine (like Perplexity) that gives step-by-step homework solutions |
 
 ## Monday, November 30, 2026
 

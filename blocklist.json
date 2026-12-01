@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T10:37:52Z",
+  "updated": "2026-12-01T10:38:15Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -457,6 +457,18 @@
       "reason": "HideMyAI: AI humanizer that makes AI-written text harder for detectors to flag",
       "added": "2026-11-30",
       "category": "ai-humanizer"
+    },
+    {
+      "site": "aifreeforever.com",
+      "reason": "AIFreeForever: unofficial site offering free no-login chat with ChatGPT models (e.g. 'GPT-6 Luna')",
+      "added": "2026-12-01",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "iask.ai",
+      "reason": "iAsk AI: AI answer engine (like Perplexity) that gives step-by-step homework solutions",
+      "added": "2026-12-01",
+      "category": "ai-chatbot"
     }
   ]
 }

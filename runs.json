@@ -74,6 +74,11 @@
       "date": "2026-11-30",
       "added": 2,
       "note": "Checked 6 candidates (follow-ups from yesterday plus news search); added Smodin and HideMyAI; skipped WriteBetterAI (couldn't confirm domain) and generic App Store chatbot apps (no website). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-01",
+      "added": 2,
+      "note": "Checked 10 candidates; added a no-login ChatGPT wrapper (AIFreeForever) and the iAsk AI answer engine; skipped TutorGPT (couldn't confirm domain), Decopy.ai (mainly an AI detector), government chatbots (America.gov, GOV.UK, CRA, VA), App Store-only solver apps, and Solvely and HomeworkAI (already listed or unconfirmed)."
     }
   ]
 }
