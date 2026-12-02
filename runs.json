@@ -79,6 +79,11 @@
       "date": "2026-12-01",
       "added": 2,
       "note": "Checked 10 candidates; added a no-login ChatGPT wrapper (AIFreeForever) and the iAsk AI answer engine; skipped TutorGPT (couldn't confirm domain), Decopy.ai (mainly an AI detector), government chatbots (America.gov, GOV.UK, CRA, VA), App Store-only solver apps, and Solvely and HomeworkAI (already listed or unconfirmed)."
+    },
+    {
+      "date": "2026-12-02",
+      "added": 1,
+      "note": "Checked 9 candidates; added the TutorGPT photo homework solver; skipped Grammarly, DeepL Write (general writing tools), paraphrasing-tool.ai (couldn't confirm), TutorUp, Tutor AI, StudyAI, TutorPal (app/extension only, no confirmed website), and QuillBot, Wordtune (already built in). No new chatbot launches found."
     }
   ]
 }

@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 78
-- **Last updated:** Dec 1, 2026, 5:38 AM Eastern
+- **Sites added so far:** 79
+- **Last updated:** Dec 2, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Wednesday, December 2, 2026
+
+Checked 9 candidates; added the TutorGPT photo homework solver; skipped Grammarly, DeepL Write (general writing tools), paraphrasing-tool.ai (couldn't confirm), TutorUp, Tutor AI, StudyAI, TutorPal (app/extension only, no confirmed website), and QuillBot, Wordtune (already built in). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `tutorgpt.io` | AI homework helper | TutorGPT: free AI homework solver; upload a photo of a problem and get the step-by-step answer |
 
 ## Tuesday, December 1, 2026
 

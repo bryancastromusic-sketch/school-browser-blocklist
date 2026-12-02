@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T10:38:15Z",
+  "updated": "2026-12-02T10:38:34Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -469,6 +469,12 @@
       "reason": "iAsk AI: AI answer engine (like Perplexity) that gives step-by-step homework solutions",
       "added": "2026-12-01",
       "category": "ai-chatbot"
+    },
+    {
+      "site": "tutorgpt.io",
+      "reason": "TutorGPT: free AI homework solver; upload a photo of a problem and get the step-by-step answer",
+      "added": "2026-12-02",
+      "category": "ai-homework"
     }
   ]
 }
