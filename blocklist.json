@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T10:38:34Z",
+  "updated": "2026-12-03T10:38:38Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -475,6 +475,36 @@
       "reason": "TutorGPT: free AI homework solver; upload a photo of a problem and get the step-by-step answer",
       "added": "2026-12-02",
       "category": "ai-homework"
+    },
+    {
+      "site": "janitorai.com",
+      "reason": "Janitor AI: AI character chatbot site with user-made characters, including adult content",
+      "added": "2026-12-03",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "crushon.ai",
+      "reason": "CrushOn.AI: AI character/romance chatbot site, including NSFW chats",
+      "added": "2026-12-03",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "candy.ai",
+      "reason": "Candy.AI: adult-oriented AI companion chatbot with AI images and voice calls",
+      "added": "2026-12-03",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "kindroid.ai",
+      "reason": "Kindroid: AI companion chatbot (18+)",
+      "added": "2026-12-03",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "nomi.ai",
+      "reason": "Nomi: AI companion chatbot focused on long-term relationships (adult-oriented)",
+      "added": "2026-12-03",
+      "category": "ai-chatbot"
     }
   ]
 }

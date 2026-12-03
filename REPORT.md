@@ -2,9 +2,21 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 79
-- **Last updated:** Dec 2, 2026, 5:38 AM Eastern
+- **Sites added so far:** 84
+- **Last updated:** Dec 3, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Thursday, December 3, 2026
+
+Checked 13 candidates; added 5 AI companion/character chatbot sites (Janitor AI, CrushOn, Candy.AI, Kindroid, Nomi); skipped Talkie and SpicyChat (couldn't confirm domain), App Store-only homework apps (no website), and Gauth, Character.AI, Chai (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `janitorai.com` | AI chatbot | Janitor AI: AI character chatbot site with user-made characters, including adult content |
+| `crushon.ai` | AI chatbot | CrushOn.AI: AI character/romance chatbot site, including NSFW chats |
+| `candy.ai` | AI chatbot | Candy.AI: adult-oriented AI companion chatbot with AI images and voice calls |
+| `kindroid.ai` | AI chatbot | Kindroid: AI companion chatbot (18+) |
+| `nomi.ai` | AI chatbot | Nomi: AI companion chatbot focused on long-term relationships (adult-oriented) |
 
 ## Wednesday, December 2, 2026
 
