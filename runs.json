@@ -89,6 +89,11 @@
       "date": "2026-12-03",
       "added": 5,
       "note": "Checked 13 candidates; added 5 AI companion/character chatbot sites (Janitor AI, CrushOn, Candy.AI, Kindroid, Nomi); skipped Talkie and SpicyChat (couldn't confirm domain), App Store-only homework apps (no website), and Gauth, Character.AI, Chai (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-04",
+      "added": 2,
+      "note": "Checked 8 candidates (incl. follow-ups from yesterday); added Talkie and SpicyChat AI character chat sites; skipped Grammarly and GPTZero (general writing/detection tools), unofficial 'Spicy Chat' copycat apps (no website), and Mistral Vibe and OpenAI dots (run on already-blocked sites). No new chatbot launches found."
     }
   ]
 }

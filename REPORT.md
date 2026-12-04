@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 84
-- **Last updated:** Dec 3, 2026, 5:38 AM Eastern
+- **Sites added so far:** 86
+- **Last updated:** Dec 4, 2026, 5:37 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Friday, December 4, 2026
+
+Checked 8 candidates (incl. follow-ups from yesterday); added Talkie and SpicyChat AI character chat sites; skipped Grammarly and GPTZero (general writing/detection tools), unofficial 'Spicy Chat' copycat apps (no website), and Mistral Vibe and OpenAI dots (run on already-blocked sites). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `talkie-ai.com` | AI chatbot | Talkie: AI character chat app/site (text, voice and video AI companions), rated 17+ |
+| `spicychat.ai` | AI chatbot | SpicyChat: AI roleplay chatbot site with user-made characters, adult-oriented |
 
 ## Thursday, December 3, 2026
 

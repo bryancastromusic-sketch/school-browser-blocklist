@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T10:38:38Z",
+  "updated": "2026-12-04T10:37:56Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -504,6 +504,18 @@
       "site": "nomi.ai",
       "reason": "Nomi: AI companion chatbot focused on long-term relationships (adult-oriented)",
       "added": "2026-12-03",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "talkie-ai.com",
+      "reason": "Talkie: AI character chat app/site (text, voice and video AI companions), rated 17+",
+      "added": "2026-12-04",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "spicychat.ai",
+      "reason": "SpicyChat: AI roleplay chatbot site with user-made characters, adult-oriented",
+      "added": "2026-12-04",
       "category": "ai-chatbot"
     }
   ]
