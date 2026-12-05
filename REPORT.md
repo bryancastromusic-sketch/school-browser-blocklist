@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 4, 2026, 5:37 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Saturday, December 5, 2026
+
+No new AI sites found — Checked 9 candidates; nothing clear enough to add. Skipped BlackTom AI (exam-answering app reported at Ohio State; couldn't confirm its web address), LitCharts, GradeSaver, SuperSummary (study-guide sites), ClickUp Brain (general work app), and government/business chatbots. No new chatbot launches found..
+
 ## Friday, December 4, 2026
 
 Checked 8 candidates (incl. follow-ups from yesterday); added Talkie and SpicyChat AI character chat sites; skipped Grammarly and GPTZero (general writing/detection tools), unofficial 'Spicy Chat' copycat apps (no website), and Mistral Vibe and OpenAI dots (run on already-blocked sites). No new chatbot launches found.

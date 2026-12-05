@@ -94,6 +94,11 @@
       "date": "2026-12-04",
       "added": 2,
       "note": "Checked 8 candidates (incl. follow-ups from yesterday); added Talkie and SpicyChat AI character chat sites; skipped Grammarly and GPTZero (general writing/detection tools), unofficial 'Spicy Chat' copycat apps (no website), and Mistral Vibe and OpenAI dots (run on already-blocked sites). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-05",
+      "added": 0,
+      "note": "Checked 9 candidates; nothing clear enough to add. Skipped BlackTom AI (exam-answering app reported at Ohio State; couldn't confirm its web address), LitCharts, GradeSaver, SuperSummary (study-guide sites), ClickUp Brain (general work app), and government/business chatbots. No new chatbot launches found."
     }
   ]
 }
