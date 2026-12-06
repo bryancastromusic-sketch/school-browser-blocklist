@@ -2,9 +2,19 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 86
-- **Last updated:** Dec 4, 2026, 5:37 AM Eastern
+- **Sites added so far:** 89
+- **Last updated:** Dec 6, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Sunday, December 6, 2026
+
+Checked 12 candidates; added 3 AI humanizers (Humbot, BypassGPT, AI Undetect); skipped BlackTom AI (still couldn't find its web address), Rephrase Lab, Humanizey, AI Paper Writer (couldn't confirm domain), Khanmigo, Grammarly, Quetext (learning/writing/plagiarism tools), and Undetectable AI, StealthWriter, HIX Bypass (already built in).
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `humbot.ai` | AI "humanizer" | Humbot: AI humanizer that rewrites AI text to try to get past AI detectors |
+| `bypassgpt.ai` | AI "humanizer" | BypassGPT: AI humanizer/'bypasser' marketed to make AI text undetectable |
+| `aiundetect.com` | AI "humanizer" | AI Undetect: AI humanizer that rewrites AI-written text to avoid detection |
 
 ## Saturday, December 5, 2026
 

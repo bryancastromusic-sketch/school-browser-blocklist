@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T10:37:56Z",
+  "updated": "2026-12-06T10:38:15Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -517,6 +517,24 @@
       "reason": "SpicyChat: AI roleplay chatbot site with user-made characters, adult-oriented",
       "added": "2026-12-04",
       "category": "ai-chatbot"
+    },
+    {
+      "site": "humbot.ai",
+      "reason": "Humbot: AI humanizer that rewrites AI text to try to get past AI detectors",
+      "added": "2026-12-06",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "bypassgpt.ai",
+      "reason": "BypassGPT: AI humanizer/'bypasser' marketed to make AI text undetectable",
+      "added": "2026-12-06",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "aiundetect.com",
+      "reason": "AI Undetect: AI humanizer that rewrites AI-written text to avoid detection",
+      "added": "2026-12-06",
+      "category": "ai-humanizer"
     }
   ]
 }

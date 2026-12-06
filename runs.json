@@ -99,6 +99,11 @@
       "date": "2026-12-05",
       "added": 0,
       "note": "Checked 9 candidates; nothing clear enough to add. Skipped BlackTom AI (exam-answering app reported at Ohio State; couldn't confirm its web address), LitCharts, GradeSaver, SuperSummary (study-guide sites), ClickUp Brain (general work app), and government/business chatbots. No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-06",
+      "added": 3,
+      "note": "Checked 12 candidates; added 3 AI humanizers (Humbot, BypassGPT, AI Undetect); skipped BlackTom AI (still couldn't find its web address), Rephrase Lab, Humanizey, AI Paper Writer (couldn't confirm domain), Khanmigo, Grammarly, Quetext (learning/writing/plagiarism tools), and Undetectable AI, StealthWriter, HIX Bypass (already built in)."
     }
   ]
 }
