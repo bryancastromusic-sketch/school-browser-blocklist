@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T10:38:15Z",
+  "updated": "2026-12-07T10:38:07Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -535,6 +535,12 @@
       "reason": "AI Undetect: AI humanizer that rewrites AI-written text to avoid detection",
       "added": "2026-12-06",
       "category": "ai-humanizer"
+    },
+    {
+      "site": "quizsolverai.com",
+      "reason": "QuizSolver AI: browser extension and site that gives AI answers to quizzes and homework",
+      "added": "2026-12-07",
+      "category": "ai-homework"
     }
   ]
 }

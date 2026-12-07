@@ -104,6 +104,11 @@
       "date": "2026-12-06",
       "added": 3,
       "note": "Checked 12 candidates; added 3 AI humanizers (Humbot, BypassGPT, AI Undetect); skipped BlackTom AI (still couldn't find its web address), Rephrase Lab, Humanizey, AI Paper Writer (couldn't confirm domain), Khanmigo, Grammarly, Quetext (learning/writing/plagiarism tools), and Undetectable AI, StealthWriter, HIX Bypass (already built in)."
+    },
+    {
+      "date": "2026-12-07",
+      "added": 1,
+      "note": "Checked 10 candidates; added QuizSolver AI; skipped Answerly AI (Canvas quiz-answer extension with 'stealth' mode, but no website found), Rephrase Lab, Humanizey, WritePaper, Paper Humanizer (couldn't confirm domain), and the humanizer pages on Grammarly and Scribbr (general sites, left for the teacher to decide). No new chatbot launches found."
     }
   ]
 }

@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 89
-- **Last updated:** Dec 6, 2026, 5:38 AM Eastern
+- **Sites added so far:** 90
+- **Last updated:** Dec 7, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Monday, December 7, 2026
+
+Checked 10 candidates; added QuizSolver AI; skipped Answerly AI (Canvas quiz-answer extension with 'stealth' mode, but no website found), Rephrase Lab, Humanizey, WritePaper, Paper Humanizer (couldn't confirm domain), and the humanizer pages on Grammarly and Scribbr (general sites, left for the teacher to decide). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `quizsolverai.com` | AI homework helper | QuizSolver AI: browser extension and site that gives AI answers to quizzes and homework |
 
 ## Sunday, December 6, 2026
 
