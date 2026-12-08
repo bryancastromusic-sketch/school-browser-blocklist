@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T10:38:07Z",
+  "updated": "2026-12-08T10:38:01Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -541,6 +541,24 @@
       "reason": "QuizSolver AI: browser extension and site that gives AI answers to quizzes and homework",
       "added": "2026-12-07",
       "category": "ai-homework"
+    },
+    {
+      "site": "mathaiapp.com",
+      "reason": "Math AI: AI math solver; photograph or type a problem and get the worked answer",
+      "added": "2026-12-08",
+      "category": "ai-homework"
+    },
+    {
+      "site": "mathful.com",
+      "reason": "Mathful: AI calculator and photo math solver that gives answers to math homework",
+      "added": "2026-12-08",
+      "category": "ai-homework"
+    },
+    {
+      "site": "easemate.ai/ai-essay-writer",
+      "reason": "EaseMate's AI essay writer page (rest of the site not blocked)",
+      "added": "2026-12-08",
+      "category": "ai-writing"
     }
   ]
 }

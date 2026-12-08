@@ -2,9 +2,19 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 90
-- **Last updated:** Dec 7, 2026, 5:38 AM Eastern
+- **Sites added so far:** 93
+- **Last updated:** Dec 8, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Tuesday, December 8, 2026
+
+Checked 14 candidates; added 2 AI math solvers (Math AI, Mathful) and EaseMate's essay-writer page; skipped WriteOS (couldn't confirm domain), Template.net, TextCortex, Rytr/HubSpot, Microsoft Math Solver, GeoGebra (general tools), App Store-only solver apps, and Mathos, Brainly, Gauth, Symbolab, FreeEssayWriter (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `mathaiapp.com` | AI homework helper | Math AI: AI math solver; photograph or type a problem and get the worked answer |
+| `mathful.com` | AI homework helper | Mathful: AI calculator and photo math solver that gives answers to math homework |
+| `easemate.ai/ai-essay-writer` | AI writing tool | EaseMate's AI essay writer page (rest of the site not blocked) |
 
 ## Monday, December 7, 2026
 

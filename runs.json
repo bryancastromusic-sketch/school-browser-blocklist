@@ -109,6 +109,11 @@
       "date": "2026-12-07",
       "added": 1,
       "note": "Checked 10 candidates; added QuizSolver AI; skipped Answerly AI (Canvas quiz-answer extension with 'stealth' mode, but no website found), Rephrase Lab, Humanizey, WritePaper, Paper Humanizer (couldn't confirm domain), and the humanizer pages on Grammarly and Scribbr (general sites, left for the teacher to decide). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-08",
+      "added": 3,
+      "note": "Checked 14 candidates; added 2 AI math solvers (Math AI, Mathful) and EaseMate's essay-writer page; skipped WriteOS (couldn't confirm domain), Template.net, TextCortex, Rytr/HubSpot, Microsoft Math Solver, GeoGebra (general tools), App Store-only solver apps, and Mathos, Brainly, Gauth, Symbolab, FreeEssayWriter (already blocked). No new chatbot launches found."
     }
   ]
 }
