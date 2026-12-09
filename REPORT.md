@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 93
-- **Last updated:** Dec 8, 2026, 5:38 AM Eastern
+- **Sites added so far:** 94
+- **Last updated:** Dec 9, 2026, 5:37 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Wednesday, December 9, 2026
+
+Checked 8 candidates; added Cluely (AI test/interview answer overlay; blocking its site stops downloads, not an already-installed app); skipped WriteOS (only self-promotional pages on a shared hosting address), Pluely and free-cluely clones (hosted on GitHub, which is protected), Template.net, WPS (general tools), and Pi (already built in). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `cluely.com` | AI tool | Cluely: 'undetectable' AI overlay app that feeds answers on screen during tests and interviews |
 
 ## Tuesday, December 8, 2026
 

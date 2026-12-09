@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T10:38:01Z",
+  "updated": "2026-12-09T10:37:57Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -559,6 +559,12 @@
       "reason": "EaseMate's AI essay writer page (rest of the site not blocked)",
       "added": "2026-12-08",
       "category": "ai-writing"
+    },
+    {
+      "site": "cluely.com",
+      "reason": "Cluely: 'undetectable' AI overlay app that feeds answers on screen during tests and interviews",
+      "added": "2026-12-09",
+      "category": "ai-other"
     }
   ]
 }

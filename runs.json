@@ -114,6 +114,11 @@
       "date": "2026-12-08",
       "added": 3,
       "note": "Checked 14 candidates; added 2 AI math solvers (Math AI, Mathful) and EaseMate's essay-writer page; skipped WriteOS (couldn't confirm domain), Template.net, TextCortex, Rytr/HubSpot, Microsoft Math Solver, GeoGebra (general tools), App Store-only solver apps, and Mathos, Brainly, Gauth, Symbolab, FreeEssayWriter (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-09",
+      "added": 1,
+      "note": "Checked 8 candidates; added Cluely (AI test/interview answer overlay; blocking its site stops downloads, not an already-installed app); skipped WriteOS (only self-promotional pages on a shared hosting address), Pluely and free-cluely clones (hosted on GitHub, which is protected), Template.net, WPS (general tools), and Pi (already built in). No new chatbot launches found."
     }
   ]
 }
