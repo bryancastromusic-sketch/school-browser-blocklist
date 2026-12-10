@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T10:37:57Z",
+  "updated": "2026-12-10T10:38:12Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -565,6 +565,18 @@
       "reason": "Cluely: 'undetectable' AI overlay app that feeds answers on screen during tests and interviews",
       "added": "2026-12-09",
       "category": "ai-other"
+    },
+    {
+      "site": "goodgrade.ai",
+      "reason": "GoodGrade: AI essay writer that generates full essays with sources, plus paraphraser",
+      "added": "2026-12-10",
+      "category": "ai-writing"
+    },
+    {
+      "site": "studyagent.com",
+      "reason": "StudyAgent (formerly StudyPro): AI essay writer with paraphraser and AI humanizer",
+      "added": "2026-12-10",
+      "category": "ai-writing"
     }
   ]
 }

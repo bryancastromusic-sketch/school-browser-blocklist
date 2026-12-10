@@ -119,6 +119,11 @@
       "date": "2026-12-09",
       "added": 1,
       "note": "Checked 8 candidates; added Cluely (AI test/interview answer overlay; blocking its site stops downloads, not an already-installed app); skipped WriteOS (only self-promotional pages on a shared hosting address), Pluely and free-cluely clones (hosted on GitHub, which is protected), Template.net, WPS (general tools), and Pi (already built in). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-10",
+      "added": 2,
+      "note": "Checked 14 candidates; added 2 AI essay writers (GoodGrade, StudyAgent); skipped CTRLpotato (hidden AI helper for proctored tests; couldn't confirm web address), StudyPro (StudyAgent's old name, address unknown), Final Round AI, Parakeet, CamCue, OphyAI, GhostPilot (job-interview tools), CollegeEssay.org (essay service; unclear), and MyEssayWriter, WriteMyEssay, Writeless (already listed). No new chatbot launches found."
     }
   ]
 }

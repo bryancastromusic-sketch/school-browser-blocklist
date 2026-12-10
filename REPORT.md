@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 94
-- **Last updated:** Dec 9, 2026, 5:37 AM Eastern
+- **Sites added so far:** 96
+- **Last updated:** Dec 10, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Thursday, December 10, 2026
+
+Checked 14 candidates; added 2 AI essay writers (GoodGrade, StudyAgent); skipped CTRLpotato (hidden AI helper for proctored tests; couldn't confirm web address), StudyPro (StudyAgent's old name, address unknown), Final Round AI, Parakeet, CamCue, OphyAI, GhostPilot (job-interview tools), CollegeEssay.org (essay service; unclear), and MyEssayWriter, WriteMyEssay, Writeless (already listed). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `goodgrade.ai` | AI writing tool | GoodGrade: AI essay writer that generates full essays with sources, plus paraphraser |
+| `studyagent.com` | AI writing tool | StudyAgent (formerly StudyPro): AI essay writer with paraphraser and AI humanizer |
 
 ## Wednesday, December 9, 2026
 
