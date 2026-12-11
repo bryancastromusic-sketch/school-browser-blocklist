@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 96
-- **Last updated:** Dec 10, 2026, 5:38 AM Eastern
+- **Sites added so far:** 97
+- **Last updated:** Dec 11, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Friday, December 11, 2026
+
+Checked 7 candidates; added Eduhack.ai (auto-fills quiz answers); skipped CTRLpotato (still no confirmed web address), CanvasPass, Canvas Helper, Answerly AI (browser extensions with no confirmed website), and Mistral Vibe (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `eduhack.ai` | AI homework helper | Eduhack.ai: AI tool/extension that auto-fills answers on quiz sites, including Canvas |
 
 ## Thursday, December 10, 2026
 
