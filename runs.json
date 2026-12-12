@@ -129,6 +129,11 @@
       "date": "2026-12-11",
       "added": 1,
       "note": "Checked 7 candidates; added Eduhack.ai (auto-fills quiz answers); skipped CTRLpotato (still no confirmed web address), CanvasPass, Canvas Helper, Answerly AI (browser extensions with no confirmed website), and Mistral Vibe (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-12",
+      "added": 1,
+      "note": "Checked 9 candidates; added CanvasWizard (Canvas quiz answer extension site); skipped CanvasPass, CanvasNinja, CheatGPT, Canvas-Wise, Canvas Quiz Filler (Chrome/Firefox extensions with no confirmed website), ExamClutch (couldn't confirm), Paperpal (writing assistant), and AI Quiz Solve (already listed). No new chatbot launches found."
     }
   ]
 }

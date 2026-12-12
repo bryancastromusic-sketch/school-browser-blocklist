@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T10:38:08Z",
+  "updated": "2026-12-12T10:38:27Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -582,6 +582,12 @@
       "site": "eduhack.ai",
       "reason": "Eduhack.ai: AI tool/extension that auto-fills answers on quiz sites, including Canvas",
       "added": "2026-12-11",
+      "category": "ai-homework"
+    },
+    {
+      "site": "canvaswizard.co",
+      "reason": "CanvasWizard: paid AI Chrome extension that shows answers to Canvas quizzes, homework and tests",
+      "added": "2026-12-12",
       "category": "ai-homework"
     }
   ]

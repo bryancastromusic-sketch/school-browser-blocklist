@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 97
-- **Last updated:** Dec 11, 2026, 5:38 AM Eastern
+- **Sites added so far:** 98
+- **Last updated:** Dec 12, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Saturday, December 12, 2026
+
+Checked 9 candidates; added CanvasWizard (Canvas quiz answer extension site); skipped CanvasPass, CanvasNinja, CheatGPT, Canvas-Wise, Canvas Quiz Filler (Chrome/Firefox extensions with no confirmed website), ExamClutch (couldn't confirm), Paperpal (writing assistant), and AI Quiz Solve (already listed). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `canvaswizard.co` | AI homework helper | CanvasWizard: paid AI Chrome extension that shows answers to Canvas quizzes, homework and tests |
 
 ## Friday, December 11, 2026
 
