@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 12, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Sunday, December 13, 2026
+
+No new AI sites found — Checked 10 candidates; nothing clear enough to add. Skipped ExamClutch (AI quiz auto-fill extension; couldn't confirm its web address), Zero Humanizer, Ninja Humanizer, AI Natural Write, AI Text Humanized, Huminify (humanizers known only from Product Hunt, no confirmed domain), and TwainGPT, GenZWrite (already listed or unconfirmed). No new chatbot launches found..
+
 ## Saturday, December 12, 2026
 
 Checked 9 candidates; added CanvasWizard (Canvas quiz answer extension site); skipped CanvasPass, CanvasNinja, CheatGPT, Canvas-Wise, Canvas Quiz Filler (Chrome/Firefox extensions with no confirmed website), ExamClutch (couldn't confirm), Paperpal (writing assistant), and AI Quiz Solve (already listed). No new chatbot launches found.

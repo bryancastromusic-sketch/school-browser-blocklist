@@ -134,6 +134,11 @@
       "date": "2026-12-12",
       "added": 1,
       "note": "Checked 9 candidates; added CanvasWizard (Canvas quiz answer extension site); skipped CanvasPass, CanvasNinja, CheatGPT, Canvas-Wise, Canvas Quiz Filler (Chrome/Firefox extensions with no confirmed website), ExamClutch (couldn't confirm), Paperpal (writing assistant), and AI Quiz Solve (already listed). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-13",
+      "added": 0,
+      "note": "Checked 10 candidates; nothing clear enough to add. Skipped ExamClutch (AI quiz auto-fill extension; couldn't confirm its web address), Zero Humanizer, Ninja Humanizer, AI Natural Write, AI Text Humanized, Huminify (humanizers known only from Product Hunt, no confirmed domain), and TwainGPT, GenZWrite (already listed or unconfirmed). No new chatbot launches found."
     }
   ]
 }
