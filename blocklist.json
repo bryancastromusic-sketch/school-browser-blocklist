@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T10:38:27Z",
+  "updated": "2026-12-14T10:38:31Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -589,6 +589,12 @@
       "reason": "CanvasWizard: paid AI Chrome extension that shows answers to Canvas quizzes, homework and tests",
       "added": "2026-12-12",
       "category": "ai-homework"
+    },
+    {
+      "site": "venice.ai",
+      "reason": "Venice AI: 'private, uncensored' AI chatbot and image generator usable without an account",
+      "added": "2026-12-14",
+      "category": "ai-chatbot"
     }
   ]
 }

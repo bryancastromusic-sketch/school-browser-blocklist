@@ -139,6 +139,11 @@
       "date": "2026-12-13",
       "added": 0,
       "note": "Checked 10 candidates; nothing clear enough to add. Skipped ExamClutch (AI quiz auto-fill extension; couldn't confirm its web address), Zero Humanizer, Ninja Humanizer, AI Natural Write, AI Text Humanized, Huminify (humanizers known only from Product Hunt, no confirmed domain), and TwainGPT, GenZWrite (already listed or unconfirmed). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-14",
+      "added": 1,
+      "note": "Checked 11 candidates; added Venice AI (no-account 'uncensored' chatbot); skipped LumiChats, SupWriter, Ninja Humanizer, Zero Humanizer, AI Natural Write, Huminify (couldn't confirm domain or purpose), Atomic Chat (unclear), and Duck.ai, Perplexity, Meta AI, Character.AI, You.com, DeepAI (already blocked). No new chatbot launches found."
     }
   ]
 }
