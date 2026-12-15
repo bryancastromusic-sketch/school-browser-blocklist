@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T10:38:31Z",
+  "updated": "2026-12-15T10:38:23Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -595,6 +595,18 @@
       "reason": "Venice AI: 'private, uncensored' AI chatbot and image generator usable without an account",
       "added": "2026-12-14",
       "category": "ai-chatbot"
+    },
+    {
+      "site": "freedomgpt.com",
+      "reason": "FreedomGPT: 'uncensored' AI chatbot (web and desktop app)",
+      "added": "2026-12-15",
+      "category": "ai-chatbot"
+    },
+    {
+      "site": "essayflow.ai",
+      "reason": "EssayFlow.ai: AI essay writer advertised as 'undetectable'",
+      "added": "2026-12-15",
+      "category": "ai-writing"
     }
   ]
 }

@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 99
-- **Last updated:** Dec 14, 2026, 5:38 AM Eastern
+- **Sites added so far:** 101
+- **Last updated:** Dec 15, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Tuesday, December 15, 2026
+
+Checked 12 candidates; added FreedomGPT (uncensored chatbot) and EssayFlow.ai ('undetectable' essay writer); skipped Uncensored.chat, Uncensored.ai, Unbottled, getessay.ai (couldn't confirm domain or purpose), Lumo by Proton (privacy assistant from an email company), Microsoft Word essay-writer page (protected Microsoft site), and iAsk, MyEssayWriter, PaperTyper, PerfectEssayWriter, GoodGrade (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `freedomgpt.com` | AI chatbot | FreedomGPT: 'uncensored' AI chatbot (web and desktop app) |
+| `essayflow.ai` | AI writing tool | EssayFlow.ai: AI essay writer advertised as 'undetectable' |
 
 ## Monday, December 14, 2026
 
