@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 15, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Wednesday, December 16, 2026
+
+No new AI sites found — Checked 9 candidates; nothing clear enough to add. Skipped getessay.ai (only linked from an "Uncensored AI" iPhone app's terms page; couldn't confirm what the site offers), AI-Essay, Solvy AI and other App Store-only homework apps (no website), and EssayBot, EssaySloth (couldn't confirm domain). No new chatbot launches found..
+
 ## Tuesday, December 15, 2026
 
 Checked 12 candidates; added FreedomGPT (uncensored chatbot) and EssayFlow.ai ('undetectable' essay writer); skipped Uncensored.chat, Uncensored.ai, Unbottled, getessay.ai (couldn't confirm domain or purpose), Lumo by Proton (privacy assistant from an email company), Microsoft Word essay-writer page (protected Microsoft site), and iAsk, MyEssayWriter, PaperTyper, PerfectEssayWriter, GoodGrade (already blocked). No new chatbot launches found.
