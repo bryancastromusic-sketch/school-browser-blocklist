@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T10:38:23Z",
+  "updated": "2026-12-17T10:40:36Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -607,6 +607,18 @@
       "reason": "EssayFlow.ai: AI essay writer advertised as 'undetectable'",
       "added": "2026-12-15",
       "category": "ai-writing"
+    },
+    {
+      "site": "passmyessay.com",
+      "reason": "PassMyEssay: AI humanizer (launched 2026) that rewrites AI-written essays to avoid detection",
+      "added": "2026-12-17",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizer.tech",
+      "reason": "Humanizer.tech: AI humanizer that rewrites AI text to try to get past AI detectors",
+      "added": "2026-12-17",
+      "category": "ai-humanizer"
     }
   ]
 }

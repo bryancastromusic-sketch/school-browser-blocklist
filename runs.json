@@ -154,6 +154,11 @@
       "date": "2026-12-16",
       "added": 0,
       "note": "Checked 9 candidates; nothing clear enough to add. Skipped getessay.ai (only linked from an \"Uncensored AI\" iPhone app's terms page; couldn't confirm what the site offers), AI-Essay, Solvy AI and other App Store-only homework apps (no website), and EssayBot, EssaySloth (couldn't confirm domain). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-17",
+      "added": 2,
+      "note": "Checked 12 candidates; added 2 AI humanizers (PassMyEssay, Humanizer.tech); skipped Humynize, Humanizey, Humanizing AI (couldn't confirm domain), WriteCheck AI (mainly an AI detector), and new ChatGPT, Claude and Gemini features (run on already-blocked sites)."
     }
   ]
 }

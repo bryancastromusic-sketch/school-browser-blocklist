@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 101
-- **Last updated:** Dec 15, 2026, 5:38 AM Eastern
+- **Sites added so far:** 103
+- **Last updated:** Dec 17, 2026, 5:40 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Thursday, December 17, 2026
+
+Checked 12 candidates; added 2 AI humanizers (PassMyEssay, Humanizer.tech); skipped Humynize, Humanizey, Humanizing AI (couldn't confirm domain), WriteCheck AI (mainly an AI detector), and new ChatGPT, Claude and Gemini features (run on already-blocked sites).
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `passmyessay.com` | AI "humanizer" | PassMyEssay: AI humanizer (launched 2026) that rewrites AI-written essays to avoid detection |
+| `humanizer.tech` | AI "humanizer" | Humanizer.tech: AI humanizer that rewrites AI text to try to get past AI detectors |
 
 ## Wednesday, December 16, 2026
 
