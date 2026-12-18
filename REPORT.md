@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 17, 2026, 5:40 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Friday, December 18, 2026
+
+No new AI sites found — Checked 8 candidates; nothing clear enough to add. Skipped ExamClutch (quiz auto-fill extension; still no confirmed web address), ChatGPT College Planner and notes-to-quiz feature, GPT-6.3, Google Guided Learning (on already-blocked or protected sites), Zapier and other general work tools, and Stanford campus tools..
+
 ## Thursday, December 17, 2026
 
 Checked 12 candidates; added 2 AI humanizers (PassMyEssay, Humanizer.tech); skipped Humynize, Humanizey, Humanizing AI (couldn't confirm domain), WriteCheck AI (mainly an AI detector), and new ChatGPT, Claude and Gemini features (run on already-blocked sites).
