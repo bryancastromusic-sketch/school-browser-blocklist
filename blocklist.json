@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T10:40:36Z",
+  "updated": "2026-12-19T10:38:00Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -618,6 +618,24 @@
       "site": "humanizer.tech",
       "reason": "Humanizer.tech: AI humanizer that rewrites AI text to try to get past AI detectors",
       "added": "2026-12-17",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizerpro.ai",
+      "reason": "Humanizer Pro: AI humanizer marketed for academic writing to pass Turnitin and other AI detectors",
+      "added": "2026-12-19",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "ai-text-humanizer.com",
+      "reason": "AI Text Humanizer: free, no-login tool that rewrites AI text to look human-written",
+      "added": "2026-12-19",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "getsolved.ai/ai-humanizer",
+      "reason": "GetSolved's AI humanizer page (rest of the site not blocked)",
+      "added": "2026-12-19",
       "category": "ai-humanizer"
     }
   ]

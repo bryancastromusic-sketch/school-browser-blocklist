@@ -2,9 +2,19 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 103
-- **Last updated:** Dec 17, 2026, 5:40 AM Eastern
+- **Sites added so far:** 106
+- **Last updated:** Dec 19, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Saturday, December 19, 2026
+
+Checked 12 candidates; added 3 AI humanizer sites/pages (Humanizer Pro, AI Text Humanizer, GetSolved's humanizer page); skipped TextSight (unclear main purpose), news-site chatbots (NewsGuard, NY Post, Washington Post), and WriteHuman, StealthGPT, Aithor (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `humanizerpro.ai` | AI "humanizer" | Humanizer Pro: AI humanizer marketed for academic writing to pass Turnitin and other AI detectors |
+| `ai-text-humanizer.com` | AI "humanizer" | AI Text Humanizer: free, no-login tool that rewrites AI text to look human-written |
+| `getsolved.ai/ai-humanizer` | AI "humanizer" | GetSolved's AI humanizer page (rest of the site not blocked) |
 
 ## Friday, December 18, 2026
 
