@@ -169,6 +169,11 @@
       "date": "2026-12-19",
       "added": 3,
       "note": "Checked 12 candidates; added 3 AI humanizer sites/pages (Humanizer Pro, AI Text Humanizer, GetSolved's humanizer page); skipped TextSight (unclear main purpose), news-site chatbots (NewsGuard, NY Post, Washington Post), and WriteHuman, StealthGPT, Aithor (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-20",
+      "added": 0,
+      "note": "Checked 9 candidates; nothing new and clear enough to add. Skipped South Korea's three new government AI chatbots (launched Dec 15; names and web addresses not confirmed), new Gemini Live and Meta Muse features (on already-blocked sites), and humanizers from December benchmark roundups that are already blocked (StealthGPT, Rephrasy, GPTHuman, Phrasly, Undetectable AI)."
     }
   ]
 }

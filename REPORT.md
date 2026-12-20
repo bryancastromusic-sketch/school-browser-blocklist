@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 19, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Sunday, December 20, 2026
+
+No new AI sites found — Checked 9 candidates; nothing new and clear enough to add. Skipped South Korea's three new government AI chatbots (launched Dec 15; names and web addresses not confirmed), new Gemini Live and Meta Muse features (on already-blocked sites), and humanizers from December benchmark roundups that are already blocked (StealthGPT, Rephrasy, GPTHuman, Phrasly, Undetectable AI)..
+
 ## Saturday, December 19, 2026
 
 Checked 12 candidates; added 3 AI humanizer sites/pages (Humanizer Pro, AI Text Humanizer, GetSolved's humanizer page); skipped TextSight (unclear main purpose), news-site chatbots (NewsGuard, NY Post, Washington Post), and WriteHuman, StealthGPT, Aithor (already blocked). No new chatbot launches found.
