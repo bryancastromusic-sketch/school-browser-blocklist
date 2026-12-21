@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 19, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Monday, December 21, 2026
+
+No new AI sites found — Checked 8 candidates; nothing new and clear enough to add. Skipped Instinct (AI assistant that works inside iMessage/Google Messages; its standalone app has no confirmed website yet), a possible second GPTHuman address (not confirmed), generic App Store chatbot apps, and humanizers from the December benchmark that are already blocked (WriteHuman, StealthGPT, Rephrasy, Undetectable AI)..
+
 ## Sunday, December 20, 2026
 
 No new AI sites found — Checked 9 candidates; nothing new and clear enough to add. Skipped South Korea's three new government AI chatbots (launched Dec 15; names and web addresses not confirmed), new Gemini Live and Meta Muse features (on already-blocked sites), and humanizers from December benchmark roundups that are already blocked (StealthGPT, Rephrasy, GPTHuman, Phrasly, Undetectable AI)..
