@@ -179,6 +179,11 @@
       "date": "2026-12-21",
       "added": 0,
       "note": "Checked 8 candidates; nothing new and clear enough to add. Skipped Instinct (AI assistant that works inside iMessage/Google Messages; its standalone app has no confirmed website yet), a possible second GPTHuman address (not confirmed), generic App Store chatbot apps, and humanizers from the December benchmark that are already blocked (WriteHuman, StealthGPT, Rephrasy, Undetectable AI)."
+    },
+    {
+      "date": "2026-12-22",
+      "added": 5,
+      "note": "Checked 12 candidates; added 2 AI essay writers (AssignmentGPT, Textero) and 3 AI homework helpers (aihomeworkhelper.org, Mindko, Global Assignment Help's AI page); skipped Apex Vision AI (Chrome extension, no confirmed website), and MyEssayWriter, StudyMonkey, WalterWrites (already blocked). No new chatbot launches found."
     }
   ]
 }

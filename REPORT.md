@@ -2,9 +2,21 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 106
-- **Last updated:** Dec 19, 2026, 5:38 AM Eastern
+- **Sites added so far:** 111
+- **Last updated:** Dec 22, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Tuesday, December 22, 2026
+
+Checked 12 candidates; added 2 AI essay writers (AssignmentGPT, Textero) and 3 AI homework helpers (aihomeworkhelper.org, Mindko, Global Assignment Help's AI page); skipped Apex Vision AI (Chrome extension, no confirmed website), and MyEssayWriter, StudyMonkey, WalterWrites (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `aihomeworkhelper.org` | AI homework helper | AI Homework Helper (.org): AI site that solves math, science and other homework |
+| `assignmentgpt.ai` | AI writing tool | AssignmentGPT: AI 'assignment helper' that writes assignments and essays |
+| `mindko.com` | AI homework helper | Mindko: AI homework helper for all subjects and levels |
+| `textero.io` | AI writing tool | Textero: AI essay generator that writes essays with citations |
+| `globalassignmenthelp.com/ai-homework-helper` | AI homework helper | Global Assignment Help's free AI homework helper page (promises 'A+ grades') |
 
 ## Monday, December 21, 2026
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T10:38:00Z",
+  "updated": "2026-12-22T10:38:26Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -637,6 +637,36 @@
       "reason": "GetSolved's AI humanizer page (rest of the site not blocked)",
       "added": "2026-12-19",
       "category": "ai-humanizer"
+    },
+    {
+      "site": "aihomeworkhelper.org",
+      "reason": "AI Homework Helper (.org): AI site that solves math, science and other homework",
+      "added": "2026-12-22",
+      "category": "ai-homework"
+    },
+    {
+      "site": "assignmentgpt.ai",
+      "reason": "AssignmentGPT: AI 'assignment helper' that writes assignments and essays",
+      "added": "2026-12-22",
+      "category": "ai-writing"
+    },
+    {
+      "site": "mindko.com",
+      "reason": "Mindko: AI homework helper for all subjects and levels",
+      "added": "2026-12-22",
+      "category": "ai-homework"
+    },
+    {
+      "site": "textero.io",
+      "reason": "Textero: AI essay generator that writes essays with citations",
+      "added": "2026-12-22",
+      "category": "ai-writing"
+    },
+    {
+      "site": "globalassignmenthelp.com/ai-homework-helper",
+      "reason": "Global Assignment Help's free AI homework helper page (promises 'A+ grades')",
+      "added": "2026-12-22",
+      "category": "ai-homework"
     }
   ]
 }
