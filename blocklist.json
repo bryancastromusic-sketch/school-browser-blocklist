@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T10:38:26Z",
+  "updated": "2026-12-23T10:38:13Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -666,6 +666,18 @@
       "site": "globalassignmenthelp.com/ai-homework-helper",
       "reason": "Global Assignment Help's free AI homework helper page (promises 'A+ grades')",
       "added": "2026-12-22",
+      "category": "ai-homework"
+    },
+    {
+      "site": "caktus.ai",
+      "reason": "Caktus AI: student AI tool with essay writer (with citations) and math solver",
+      "added": "2026-12-23",
+      "category": "ai-writing"
+    },
+    {
+      "site": "coursology.com",
+      "reason": "Coursology: AI homework helper that gives quick answers across subjects",
+      "added": "2026-12-23",
       "category": "ai-homework"
     }
   ]

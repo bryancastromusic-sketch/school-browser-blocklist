@@ -184,6 +184,11 @@
       "date": "2026-12-22",
       "added": 5,
       "note": "Checked 12 candidates; added 2 AI essay writers (AssignmentGPT, Textero) and 3 AI homework helpers (aihomeworkhelper.org, Mindko, Global Assignment Help's AI page); skipped Apex Vision AI (Chrome extension, no confirmed website), and MyEssayWriter, StudyMonkey, WalterWrites (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-23",
+      "added": 2,
+      "note": "Checked 12 candidates; added Caktus AI (essay writer + math solver) and Coursology (AI homework helper); skipped JotBot, IvyPanda, AcademicHelp, Jingular (couldn't confirm domain or purpose), and Edubrain, Gauth, Solvely, StudyX, StudyMonkey, Cramly, Samwell, Litero (already blocked or unconfirmed). No new chatbot launches found."
     }
   ]
 }
