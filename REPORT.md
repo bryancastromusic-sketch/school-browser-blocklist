@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 113
-- **Last updated:** Dec 23, 2026, 5:38 AM Eastern
+- **Sites added so far:** 114
+- **Last updated:** Dec 24, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Thursday, December 24, 2026
+
+Checked 9 candidates; added JotBot (AI essay writer); skipped AcademicHelp and IvyPanda (couldn't confirm domain or AI features), Ask Redfin (home-search assistant), Openchat (App Store app), and ChatGPT app and plugin updates (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `myjotbot.com` | AI writing tool | JotBot: AI writing assistant with AI essay writer and outline generator |
 
 ## Wednesday, December 23, 2026
 

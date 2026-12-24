@@ -189,6 +189,11 @@
       "date": "2026-12-23",
       "added": 2,
       "note": "Checked 12 candidates; added Caktus AI (essay writer + math solver) and Coursology (AI homework helper); skipped JotBot, IvyPanda, AcademicHelp, Jingular (couldn't confirm domain or purpose), and Edubrain, Gauth, Solvely, StudyX, StudyMonkey, Cramly, Samwell, Litero (already blocked or unconfirmed). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-24",
+      "added": 1,
+      "note": "Checked 9 candidates; added JotBot (AI essay writer); skipped AcademicHelp and IvyPanda (couldn't confirm domain or AI features), Ask Redfin (home-search assistant), Openchat (App Store app), and ChatGPT app and plugin updates (already blocked). No new chatbot launches found."
     }
   ]
 }

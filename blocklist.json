@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T10:38:13Z",
+  "updated": "2026-12-24T10:38:23Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -679,6 +679,12 @@
       "reason": "Coursology: AI homework helper that gives quick answers across subjects",
       "added": "2026-12-23",
       "category": "ai-homework"
+    },
+    {
+      "site": "myjotbot.com",
+      "reason": "JotBot: AI writing assistant with AI essay writer and outline generator",
+      "added": "2026-12-24",
+      "category": "ai-writing"
     }
   ]
 }
