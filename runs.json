@@ -194,6 +194,11 @@
       "date": "2026-12-24",
       "added": 1,
       "note": "Checked 9 candidates; added JotBot (AI essay writer); skipped AcademicHelp and IvyPanda (couldn't confirm domain or AI features), Ask Redfin (home-search assistant), Openchat (App Store app), and ChatGPT app and plugin updates (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-25",
+      "added": 3,
+      "note": "Checked 14 candidates; added 3 AI essay writers (The Good AI, EssayGenius, PaperGen); skipped Writier, Anywrite, Writelyai (couldn't confirm domain), Liner, Penelope, ContentBot (research/general writing tools), Studocu's Ace tutor (study-notes site; AI tutor runs in WhatsApp/iMessage), South Korea's 'AI for All' (government service), and Jenni, Textero, MyEssayWriter, Essay-Builder, Wordtune (already blocked). No new chatbot launches found."
     }
   ]
 }

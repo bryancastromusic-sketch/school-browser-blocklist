@@ -2,9 +2,19 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 114
-- **Last updated:** Dec 24, 2026, 5:38 AM Eastern
+- **Sites added so far:** 117
+- **Last updated:** Dec 25, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Friday, December 25, 2026
+
+Checked 14 candidates; added 3 AI essay writers (The Good AI, EssayGenius, PaperGen); skipped Writier, Anywrite, Writelyai (couldn't confirm domain), Liner, Penelope, ContentBot (research/general writing tools), Studocu's Ace tutor (study-notes site; AI tutor runs in WhatsApp/iMessage), South Korea's 'AI for All' (government service), and Jenni, Textero, MyEssayWriter, Essay-Builder, Wordtune (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `the-good-ai.com` | AI writing tool | The Good AI: AI essay writer that outlines and writes academic essays |
+| `essaygenius.ai` | AI writing tool | EssayGenius: AI essay writer (Genius, Expand, Paraphrase, Continue modes) |
+| `papergen.ai` | AI writing tool | PaperGen: AI paper generator with citations and 'AI detection bypassing' |
 
 ## Thursday, December 24, 2026
 

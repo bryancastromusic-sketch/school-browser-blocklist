@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T10:38:23Z",
+  "updated": "2026-12-25T10:38:25Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -684,6 +684,24 @@
       "site": "myjotbot.com",
       "reason": "JotBot: AI writing assistant with AI essay writer and outline generator",
       "added": "2026-12-24",
+      "category": "ai-writing"
+    },
+    {
+      "site": "the-good-ai.com",
+      "reason": "The Good AI: AI essay writer that outlines and writes academic essays",
+      "added": "2026-12-25",
+      "category": "ai-writing"
+    },
+    {
+      "site": "essaygenius.ai",
+      "reason": "EssayGenius: AI essay writer (Genius, Expand, Paraphrase, Continue modes)",
+      "added": "2026-12-25",
+      "category": "ai-writing"
+    },
+    {
+      "site": "papergen.ai",
+      "reason": "PaperGen: AI paper generator with citations and 'AI detection bypassing'",
+      "added": "2026-12-25",
       "category": "ai-writing"
     }
   ]
