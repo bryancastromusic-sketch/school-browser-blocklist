@@ -6,6 +6,10 @@ Every morning an automated check looks for new or renamed AI websites and adds t
 - **Last updated:** Dec 25, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
 
+## Saturday, December 26, 2026
+
+No new AI sites found — Checked 10 candidates; nothing clear enough to add. Skipped Writier and AnyWrite (general writing assistants, not essay tools), Writelyai and Essayness (couldn't confirm domain), and App Store-only math solver apps (no website). No new chatbot launches found..
+
 ## Friday, December 25, 2026
 
 Checked 14 candidates; added 3 AI essay writers (The Good AI, EssayGenius, PaperGen); skipped Writier, Anywrite, Writelyai (couldn't confirm domain), Liner, Penelope, ContentBot (research/general writing tools), Studocu's Ace tutor (study-notes site; AI tutor runs in WhatsApp/iMessage), South Korea's 'AI for All' (government service), and Jenni, Textero, MyEssayWriter, Essay-Builder, Wordtune (already blocked). No new chatbot launches found.
