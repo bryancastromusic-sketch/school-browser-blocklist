@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25T10:38:25Z",
+  "updated": "2026-12-27T10:38:29Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -703,6 +703,12 @@
       "reason": "PaperGen: AI paper generator with citations and 'AI detection bypassing'",
       "added": "2026-12-25",
       "category": "ai-writing"
+    },
+    {
+      "site": "thetawise.ai",
+      "reason": "Thetawise: AI math homework solver listed as a top pick for solving math homework",
+      "added": "2026-12-27",
+      "category": "ai-homework"
     }
   ]
 }

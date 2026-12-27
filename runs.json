@@ -204,6 +204,11 @@
       "date": "2026-12-26",
       "added": 0,
       "note": "Checked 10 candidates; nothing clear enough to add. Skipped Writier and AnyWrite (general writing assistants, not essay tools), Writelyai and Essayness (couldn't confirm domain), and App Store-only math solver apps (no website). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-27",
+      "added": 1,
+      "note": "Checked 10 candidates; added Thetawise.ai (AI math homework solver); skipped ClickUp, Grammarly, Gemini in Docs (general tools/protected), and ChatGPT, Socratic, Perplexity, QuillBot (already built in). No new chatbot launches found."
     }
   ]
 }

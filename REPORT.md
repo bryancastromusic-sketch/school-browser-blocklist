@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 117
-- **Last updated:** Dec 25, 2026, 5:38 AM Eastern
+- **Sites added so far:** 118
+- **Last updated:** Dec 27, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Sunday, December 27, 2026
+
+Checked 10 candidates; added Thetawise.ai (AI math homework solver); skipped ClickUp, Grammarly, Gemini in Docs (general tools/protected), and ChatGPT, Socratic, Perplexity, QuillBot (already built in). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `thetawise.ai` | AI homework helper | Thetawise: AI math homework solver listed as a top pick for solving math homework |
 
 ## Saturday, December 26, 2026
 
