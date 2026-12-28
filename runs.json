@@ -209,6 +209,11 @@
       "date": "2026-12-27",
       "added": 1,
       "note": "Checked 10 candidates; added Thetawise.ai (AI math homework solver); skipped ClickUp, Grammarly, Gemini in Docs (general tools/protected), and ChatGPT, Socratic, Perplexity, QuillBot (already built in). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-28",
+      "added": 2,
+      "note": "Checked 12 candidates; added 2 AI math solvers (Math.bot, AIMath.com); skipped Synthesis Tutor (learning app for young kids), Julius AI (data-analysis tool), LearnFast and Mathbuddy (couldn't confirm domain), South Korea's 'AI for All' and other government/business chatbots, and Wolfram Alpha (general math site); Mathos, Photomath, Symbolab, Solvely, Gauth, Mathful already blocked."
     }
   ]
 }

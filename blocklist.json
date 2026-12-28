@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T10:38:29Z",
+  "updated": "2026-12-28T10:38:31Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -708,6 +708,18 @@
       "site": "thetawise.ai",
       "reason": "Thetawise: AI math homework solver listed as a top pick for solving math homework",
       "added": "2026-12-27",
+      "category": "ai-homework"
+    },
+    {
+      "site": "math.bot",
+      "reason": "Math.bot: AI math solver (GPT-4o based) that solves math problems step by step",
+      "added": "2026-12-28",
+      "category": "ai-homework"
+    },
+    {
+      "site": "aimath.com",
+      "reason": "AIMath.com: AI math solver that gives answers to math homework problems",
+      "added": "2026-12-28",
       "category": "ai-homework"
     }
   ]

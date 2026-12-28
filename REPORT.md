@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 118
-- **Last updated:** Dec 27, 2026, 5:38 AM Eastern
+- **Sites added so far:** 120
+- **Last updated:** Dec 28, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Monday, December 28, 2026
+
+Checked 12 candidates; added 2 AI math solvers (Math.bot, AIMath.com); skipped Synthesis Tutor (learning app for young kids), Julius AI (data-analysis tool), LearnFast and Mathbuddy (couldn't confirm domain), South Korea's 'AI for All' and other government/business chatbots, and Wolfram Alpha (general math site); Mathos, Photomath, Symbolab, Solvely, Gauth, Mathful already blocked.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `math.bot` | AI homework helper | Math.bot: AI math solver (GPT-4o based) that solves math problems step by step |
+| `aimath.com` | AI homework helper | AIMath.com: AI math solver that gives answers to math homework problems |
 
 ## Sunday, December 27, 2026
 
