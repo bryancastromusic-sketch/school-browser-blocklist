@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 120
-- **Last updated:** Dec 28, 2026, 5:38 AM Eastern
+- **Sites added so far:** 121
+- **Last updated:** Dec 29, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Tuesday, December 29, 2026
+
+Checked 10 candidates; added Yomu AI (AI essay/academic writing tool); skipped Detecting-ai.com, GPTZero, Quetext (AI/plagiarism detectors), Grammarly (general writing tool), App Store-only chatbot apps, and The Good AI, Clever AI Humanizer, Essay Humanizer, Undetectable AI, QuillBot (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `yomu.ai` | AI writing tool | Yomu AI: AI academic writing tool listed among top AI essay writers |
 
 ## Monday, December 28, 2026
 
