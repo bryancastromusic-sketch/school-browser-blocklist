@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 121
-- **Last updated:** Dec 29, 2026, 5:38 AM Eastern
+- **Sites added so far:** 122
+- **Last updated:** Dec 30, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Wednesday, December 30, 2026
+
+Checked 9 candidates; added HIX.AI (essay writer, AI chat and humanizer suite; its HIX Bypass site was already built in); skipped Scribbr and QuillBot humanizer pages (general/built-in sites), and Clever AI Humanizer, Grubby, Phrasly (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `hix.ai` | AI writing tool | HIX.AI: AI writing suite with essay writer, HIX Chat (GPT/Claude/Gemini) and AI humanizer |
 
 ## Tuesday, December 29, 2026
 

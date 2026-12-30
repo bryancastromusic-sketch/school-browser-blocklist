@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T10:38:34Z",
+  "updated": "2026-12-30T10:38:47Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -726,6 +726,12 @@
       "site": "yomu.ai",
       "reason": "Yomu AI: AI academic writing tool listed among top AI essay writers",
       "added": "2026-12-29",
+      "category": "ai-writing"
+    },
+    {
+      "site": "hix.ai",
+      "reason": "HIX.AI: AI writing suite with essay writer, HIX Chat (GPT/Claude/Gemini) and AI humanizer",
+      "added": "2026-12-30",
       "category": "ai-writing"
     }
   ]

@@ -219,6 +219,11 @@
       "date": "2026-12-29",
       "added": 1,
       "note": "Checked 10 candidates; added Yomu AI (AI essay/academic writing tool); skipped Detecting-ai.com, GPTZero, Quetext (AI/plagiarism detectors), Grammarly (general writing tool), App Store-only chatbot apps, and The Good AI, Clever AI Humanizer, Essay Humanizer, Undetectable AI, QuillBot (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-30",
+      "added": 1,
+      "note": "Checked 9 candidates; added HIX.AI (essay writer, AI chat and humanizer suite; its HIX Bypass site was already built in); skipped Scribbr and QuillBot humanizer pages (general/built-in sites), and Clever AI Humanizer, Grubby, Phrasly (already blocked). No new chatbot launches found."
     }
   ]
 }
