@@ -2,9 +2,17 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 122
-- **Last updated:** Dec 30, 2026, 5:38 AM Eastern
+- **Sites added so far:** 123
+- **Last updated:** Dec 31, 2026, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Thursday, December 31, 2026
+
+Checked 11 candidates; added HumanizeAI.com (humanizer); skipped HumanizeKit, AHelp, Wrizzle, Nichesss, Picsart AI Writer (couldn't confirm domain or not student-focused), Lumo, DeepSeek, Mistral Vibe, Perplexity (general/already blocked), and EssayGPT (part of hix.ai, already blocked), Eduwriter, AssignmentGPT, StealthGPT, Clever AI Humanizer, Undetectable AI (already blocked). No new chatbot launches found.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `humanizeai.com` | AI "humanizer" | HumanizeAI.com: paid AI humanizer that rewrites AI text to get past AI detectors |
 
 ## Wednesday, December 30, 2026
 

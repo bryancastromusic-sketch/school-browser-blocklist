@@ -224,6 +224,11 @@
       "date": "2026-12-30",
       "added": 1,
       "note": "Checked 9 candidates; added HIX.AI (essay writer, AI chat and humanizer suite; its HIX Bypass site was already built in); skipped Scribbr and QuillBot humanizer pages (general/built-in sites), and Clever AI Humanizer, Grubby, Phrasly (already blocked). No new chatbot launches found."
+    },
+    {
+      "date": "2026-12-31",
+      "added": 1,
+      "note": "Checked 11 candidates; added HumanizeAI.com (humanizer); skipped HumanizeKit, AHelp, Wrizzle, Nichesss, Picsart AI Writer (couldn't confirm domain or not student-focused), Lumo, DeepSeek, Mistral Vibe, Perplexity (general/already blocked), and EssayGPT (part of hix.ai, already blocked), Eduwriter, AssignmentGPT, StealthGPT, Clever AI Humanizer, Undetectable AI (already blocked). No new chatbot launches found."
     }
   ]
 }
