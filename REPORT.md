@@ -2,9 +2,18 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 123
-- **Last updated:** Dec 31, 2026, 5:38 AM Eastern
+- **Sites added so far:** 125
+- **Last updated:** Jan 1, 2027, 5:39 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Friday, January 1, 2027
+
+Searched year-end AI launch roundups, new humanizers and homework solvers. Added 2 humanizers. humanizeai.pro skipped (already built in); homework-solver results were App Store-only apps.
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `ryne.ai` | AI "humanizer" | Ryne AI: AI text humanizer marketed to bypass AI detectors like Turnitin and GPTZero |
+| `humanizer.pro` | AI "humanizer" | Humanizer.Pro: AI humanizer that rewrites AI-generated text so detectors won't flag it |
 
 ## Thursday, December 31, 2026
 

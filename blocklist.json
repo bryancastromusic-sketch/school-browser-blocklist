@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T10:38:35Z",
+  "updated": "2027-01-01T10:39:37Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -738,6 +738,18 @@
       "site": "humanizeai.com",
       "reason": "HumanizeAI.com: paid AI humanizer that rewrites AI text to get past AI detectors",
       "added": "2026-12-31",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "ryne.ai",
+      "reason": "Ryne AI: AI text humanizer marketed to bypass AI detectors like Turnitin and GPTZero",
+      "added": "2027-01-01",
+      "category": "ai-humanizer"
+    },
+    {
+      "site": "humanizer.pro",
+      "reason": "Humanizer.Pro: AI humanizer that rewrites AI-generated text so detectors won't flag it",
+      "added": "2027-01-01",
       "category": "ai-humanizer"
     }
   ]
