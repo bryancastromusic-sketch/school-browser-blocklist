@@ -2,9 +2,20 @@
 
 Every morning an automated check looks for new or renamed AI websites and adds them to School Browser's blocklist. This page shows what was added and why.
 
-- **Sites added so far:** 125
-- **Last updated:** Jan 1, 2027, 5:39 AM Eastern
+- **Sites added so far:** 129
+- **Last updated:** Jan 2, 2027, 5:38 AM Eastern
 - **To unblock a site:** open the Teacher Dashboard → 🚫 Blocked sites → Unblock. Unblocking takes effect on students' browsers within a minute.
+
+## Saturday, January 2, 2027
+
+Searched AI essay generator reviews and chatbot rebrands. Added 3 essay writers and PolyBuzz's .com domain. Skipped ToolBaz (unclear whether main site is .com or .org) and EssayDone (domain not confirmed).
+
+| Site | Type | Why it was blocked |
+|---|---|---|
+| `uniwriter.ai` | AI writing tool | UniWriter: AI that writes full referenced essays to a chosen grade from just the essay question |
+| `essayness.com` | AI writing tool | Essayness: free AI essay generator that writes academic, persuasive and narrative essays |
+| `wrizzle.ai` | AI writing tool | Wrizzle AI: no-login AI essay writer and paraphraser with 30+ writing tools |
+| `polybuzz.com` | AI chatbot | PolyBuzz (.com address): AI character chatbot site like Character.AI; polybuzz.ai is already blocked |
 
 ## Friday, January 1, 2027
 

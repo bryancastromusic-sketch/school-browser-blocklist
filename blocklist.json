@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T10:39:37Z",
+  "updated": "2027-01-02T10:38:20Z",
   "sites": [
     {
       "site": "writehuman.ai",
@@ -751,6 +751,30 @@
       "reason": "Humanizer.Pro: AI humanizer that rewrites AI-generated text so detectors won't flag it",
       "added": "2027-01-01",
       "category": "ai-humanizer"
+    },
+    {
+      "site": "uniwriter.ai",
+      "reason": "UniWriter: AI that writes full referenced essays to a chosen grade from just the essay question",
+      "added": "2027-01-02",
+      "category": "ai-writing"
+    },
+    {
+      "site": "essayness.com",
+      "reason": "Essayness: free AI essay generator that writes academic, persuasive and narrative essays",
+      "added": "2027-01-02",
+      "category": "ai-writing"
+    },
+    {
+      "site": "wrizzle.ai",
+      "reason": "Wrizzle AI: no-login AI essay writer and paraphraser with 30+ writing tools",
+      "added": "2027-01-02",
+      "category": "ai-writing"
+    },
+    {
+      "site": "polybuzz.com",
+      "reason": "PolyBuzz (.com address): AI character chatbot site like Character.AI; polybuzz.ai is already blocked",
+      "added": "2027-01-02",
+      "category": "ai-chatbot"
     }
   ]
 }

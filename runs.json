@@ -234,6 +234,11 @@
       "date": "2027-01-01",
       "added": 2,
       "note": "Searched year-end AI launch roundups, new humanizers and homework solvers. Added 2 humanizers. humanizeai.pro skipped (already built in); homework-solver results were App Store-only apps."
+    },
+    {
+      "date": "2027-01-02",
+      "added": 4,
+      "note": "Searched AI essay generator reviews and chatbot rebrands. Added 3 essay writers and PolyBuzz's .com domain. Skipped ToolBaz (unclear whether main site is .com or .org) and EssayDone (domain not confirmed)."
     }
   ]
 }
